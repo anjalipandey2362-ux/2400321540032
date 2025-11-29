@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Placement & Intern Sessions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Poppins",sans-serif;
+}
+
+body{
+  background:#eef5ff;
+}
+
+
+nav{
+  background:#b7d8ff;
+  padding:16px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:3px solid #6ab4ff;
+}
+
+.logo{
+  font-size:26px;
+  font-weight:800;
+  color:#003366;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:25px;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:#003e92;
+  font-size:18px;
+  font-weight:600;
+  transition:0.3s;
+}
+
+nav ul li a:hover{
+  color:#0b74ff;
+  transform:scale(1.07);
+}
+
+/* Section */
+#sessions{
+  padding:50px 20px;
+  text-align:center;
+}
+
+#sessions h1{
+  font-size:36px;
+  font-weight:800;
+  color:#0b3d91;
+  margin-bottom:20px;
+}
+
+.session-container{
+  display:flex;
+  gap:25px;
+  justify-content:center;
+  flex-wrap:wrap;
+  padding:20px;
+}
+
+.card{
+  width:330px;
+  background:white;
+  border-radius:14px;
+  padding:22px;
+  box-shadow:0 4px 14px rgba(0,0,0,0.12);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+.card h2{
+  font-size:22px;
+  font-weight:700;
+  color:#0051a3;
+}
+
+.card p{
+  font-size:15px;
+  margin-top:8px;
+  color:#4b4f52;
+  line-height:1.6;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:14px;
+  padding:10px 14px;
+  background:#0b74ff;
+  color:white;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:600;
+  font-size:14px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#005fcc;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  
+  <h1>Upcoming Guidance Sessions</h1>
+
+
+</nav>
+
+<!-- SESSIONS SECTION -->
+<section id="sessions">
+ 
+
+  <div class="session-container">
+    
+    <div class="card">
+      <h2>Session by Placed Students & Interns</h2>
+      <p><strong>Topic:</strong> Complete Interview Strategy</p>
+      <p><strong>Speaker:</strong> Rahul Sharma (Placed at Microsoft)</p>
+      <p><strong>Date:</strong> 10 Dec 2025 | 05:00 PM</p>
+      <a href="#" class="btn">Register Now</a>
+    </div>
+
+    
+    <div class="card">
+      <h2> Chat Session </h2>
+      <p><strong>Topic:</strong> Roadmap for Software Developer</p>
+      <p><strong>Speaker:</strong> Neha Singh (Google, SDE)</p>
+      <p><strong>Date:</strong> 15 Dec 2025 | 06:30 PM</p>
+      <a href="#" class="btn">Join Session</a>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

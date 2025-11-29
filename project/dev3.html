@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guidance Sessions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Poppins",sans-serif;
+}
+
+body{
+  background:#eef5ff;
+}
+
+/* NAVBAR */
+nav{
+  background:#b7d8ff;
+  padding:16px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:3px solid #6ab4ff;
+}
+
+.logo{
+  font-size:26px;
+  font-weight:800;
+  color:#003366;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:25px;
+}
+
+nav ul li a{
+  text-decoration:none;
+  font-size:18px;
+  font-weight:600;
+  color:#003e92;
+  transition:0.3s;
+}
+
+nav ul li a:hover{
+  color:#0b74ff;
+}
+
+/* SESSIONS STYLING */
+#sessions{
+  text-align:center;
+  padding:50px 20px;
+}
+
+#sessions h1{
+  font-size:36px;
+  font-weight:800;
+  color:#0b3d91;
+}
+
+/* Cards */
+.session-container{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  flex-wrap:wrap;
+  padding:30px;
+}
+
+.card{
+  width:320px;
+  background:white;
+  padding:22px;
+  border-radius:14px;
+  box-shadow:0 4px 14px rgba(0,0,0,0.15);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+.card h2{
+  font-size:22px;
+  font-weight:700;
+  color:#0051a3;
+}
+
+.card p{
+  font-size:15px;
+  margin-top:8px;
+  color:#444;
+  line-height:1.6;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:14px;
+  background:#0b74ff;
+  color:white;
+  padding:10px 14px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:600;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2 class="logo">Student Growth System</h2>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="#">Courses</a></li>
+    <li><a href="index2.html">Sessions</a></li>
+    <li><a href="#">Placement</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- SESSIONS SECTION -->
+<section id="sessions">
+  <h1>Upcoming Guidance Sessions</h1>
+
+  <div class="session-container">
+
+    <!-- Session by Interns / Placed Students -->
+    <div class="card">
+      <h2>Session by Interns & Placement Holders</h2>
+      <p><strong>Topic:</strong> Complete Interview Strategy & Roadmap</p>
+      <p><strong>Speaker:</strong> Rahul Sharma (Microsoft Intern)</p>
+      <p><strong>Date:</strong> 10 Dec 2025 | 5:00 PM</p>
+      <a href="#" class="btn">Register Now</a>
+    </div>
+
+    <!-- Session by Alumni / Experts -->
+    <div class="card">
+      <h2>Session by Alumni & Industry Expert</h2>
+      <p><strong>Topic:</strong> Cracking FAANG Companies</p>
+      <p><strong>Speaker:</strong> Neha Singh (Google SDE)</p>
+      <p><strong>Date:</strong> 15 Dec 2025 | 6:30 PM</p>
+      <a href="#" class="btn">Join Session</a>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

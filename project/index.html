@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Growth & Placement System</title>
+
+<style>
+/* General Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: #f5f7fa;
+    color: #222;
+}
+
+/* Navbar */
+nav{
+    width: 100%;
+    padding: 20px;
+    background: #1e1e2c;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.logo{
+    font-size: 26px;
+    font-weight: 600;
+}
+
+/* Home Section */
+#home{
+    padding: 40px 0;
+    text-align: center;
+    font-size: 22px;
+    color: #333;
+}
+
+#home p{
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Placement Section */
+#placement{
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#placement h2{
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #1e1e2c;
+}
+
+/* Cards Container */
+.placement-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* Card Styling */
+.card{
+    width: 300px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform .4s, box-shadow .4s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.card h3{
+    font-size: 24px;
+    color: #0077ff;
+    margin-bottom: 10px;
+}
+
+.card p{
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+/* Button */
+.btn{
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: #0077ff;
+    color: #fff;
+    transition: .3s;
+}
+
+.btn:hover{
+    background: #0056cc;
+}
+
+/* Animation */
+@keyframes fadeIn{
+    from{opacity: 0;}
+    to{opacity: 1;}
+}
+
+/* Responsive */
+@media (max-width: 768px){
+    .placement-container{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+    <h2 class="logo">Welcome to Student Growth Platform</h2>
+</nav>
+
+<section id="home">
+    <p>Providing career support, skill development & placement guidance</p>
+</section>
+
+<!-- -------------- PLACEMENT SECTION -------------- -->
+<section id="placement">
+    <h2>Recent Placement Records</h2>
+
+    <div class="placement-container">
+
+        <div class="card">
+            <h3>Google</h3>
+            <p><strong>Role:</strong> Software Engineer</p>
+            <p><strong>Package:</strong> 45 LPA</p>
+            <p><strong>Branch:</strong> CSE</p>
+            <a href="https://www.linkedin.com/" target="_blank" class="btn">LinkedIn Profile</a>
+        </div>
+
+        <div class="card">
+            <h3>Microsoft</h3>
+            <p><strong>Role:</strong> Cloud Engineer</p>
+            <p><strong>Package:</strong> 32 LPA</p>
+            <p><strong>Branch:</strong> IT</p>
+            <a href="https://www.linkedin.com/" target="_blank" class="btn">LinkedIn Profile</a>
+        </div>
+
+        <div class="card">
+            <h3>TCS</h3>
+            <p><strong>Role:</strong> System Engineer</p>
+            <p><strong>Package:</strong> 8 LPA</p>
+            <p><strong>Branch:</strong> ECE</p>
+            <a href="https://www.linkedin.com/" target="_blank" class="btn">LinkedIn Profile</a>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!Doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ABES Job Spirit — Home</title>
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root{
+  --bg:#f4f7ff; 
+  --card:#ffffff; 
+  --accent:#0b74ff; 
+  --muted:#6e8bbf;
+  font-family: "Poppins", sans-serif;
+}
+
+body{
+  margin:0;background:var(--bg);color:#000;
+}
+
+
+header {
+  background: linear-gradient(90deg, #4a90e2, #005bea);
+  color: white;
+  padding: 18px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo-title{
+  font-size:26px;
+  font-weight:800;
+}
+
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:white;
+  font-weight:600;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#c7e4ff;
+}
+
+
+.top-section{
+  padding:70px 16px;
+  text-align:center;
+  animation: fadeIn 1s ease-in;
+}
+
+.top-section h2{
+  font-size:40px;font-weight:800;margin-bottom:10px;color:#003c8f;
+}
+
+.top-section p{
+  font-size:17px;max-width:650px;margin:0 auto 24px;color:#4b5778;
+}
+
+.btn-main{
+  background:var(--accent);color:#fff;padding:14px 26px;border-radius:50px;
+  text-decoration:none;font-size:17px;font-weight:600;
+  transition:0.3s;display:inline-block;
+}
+
+.btn-main:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 22px rgba(11, 116, 255, 0.4);
+}
+
+
+.three-col{
+  max-width:1100px;margin:40px auto;padding:0 16px;
+  display:grid;gap:24px;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+}
+
+.card{
+  background:var(--card);border-radius:20px;padding:26px;
+  box-shadow:0 4px 16px rgba(0,0,0,0.08);
+  transition:0.3s;position:relative;overflow:hidden;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 10px 24px rgba(0,0,0,0.12);
+}
+
+.card h3{
+  margin-top:0;font-size:22px;color:#0b3d91;font-weight:700;
+}
+
+.card p{
+  font-size:15px;color:#4b5778;line-height:1.5;
+}
+
+.card a{
+  margin-top:12px;display:inline-block;text-decoration:none;
+  font-weight:600;font-size:15px;color:#0b74ff;
+}
+
+.icon{
+  font-size:38px;margin-bottom:10px;color:#0b74ff;
+}
+
+
+footer{
+  text-align:center;padding:20px;color:#4b5778;font-size:14px;margin-top:50px;
+}
+
+
+@keyframes fadeIn {
+  from{opacity:0;transform:translateY(15px);}
+  to{opacity:1;transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo-title" style="text-align:center;">ABES JOB SPIRIT</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="index2.html">Sessions</a>
+  </nav>
+</header>
+
+<div class="top-section">
+  <h2>Mentor. Motivate. Move Forward.</h2>
+  <p>Your all-in-one platform for placement success, alumni guidance & startup inspiration — built for our college community.</p>
+  <a href="index.html" class="btn-main">View Placed Students</a>
+</div>
+
+<section class="three-col">
+  <div class="card">
+    <i class="fa-solid fa-users icon"></i>
+    <h3>Placement Sessions</h3>
+    <p>Interact with placed students & explore real interview experiences, strategies & tips for success.</p>
+    <a href="index2.html">View Sessions →</a>
+  </div>
+
+  <div class="card">
+    <i class="fa-solid fa-briefcase icon"></i>
+    <h3>Placement Information</h3>
+    <p>Explore details of placed students — company, role, experience insights & LinkedIn profiles.</p>
+    <a href="index.html">Open Dashboard →</a>
+  </div>
+
+  <div class="card">
+    <i class="fa-solid fa-lightbulb icon"></i>
+    <h3>Startup Vision</h3>
+    <p>Learn how to build startups, share ideas, find team members & innovate for the future.</p>
+    <a href="#">Explore Startup Hub →</a>
+  </div>
+</section>
+
+<footer>© 2025 ABES Job Spirit — Empowering students for a brighter future</footer>
+
+</body>
+</html>
